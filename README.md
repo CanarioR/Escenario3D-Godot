@@ -99,7 +99,7 @@ Mundo (Node3D)
 
 ## 🎥 Video Demostración
 
-[Ver video](screenshots/Gameplay_godot.mp4)
+[![Ver Video en YouTube](https://img.youtube.com/vi/udUpnrc_oZA/maxresdefault.jpg)](https://youtu.be/udUpnrc_oZA)
 ---
 
 ## 🚀 Cómo Ejecutar el Proyecto
@@ -152,7 +152,7 @@ Si descargaste los archivos exportados o exportaste el proyecto:
 ## 🔗 Enlaces
 
 - **Repositorio GitHub:** [https://github.com/CanarioR/Escenario3D-Godot](https://github.com/CanarioR/Escenario3D-Godot)
-- **Video Demostración:** [Ver aquí](screenshots/Gameplay_godot.mp4)
+- **Video Demostración:** [![Video Demostración](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
 ---
 
@@ -210,3 +210,4 @@ Proyecto 3D/
 ```
 
 ---
+
