@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3 uid="uid://cjfvranhf7qp3"]
+
+[ext_resource type="PackedScene" uid="uid://drh332vahkdc7" path="res://src/scenes/player.tscn" id="1_tabwl"]
+[ext_resource type="PackedScene" uid="uid://bg1ah8nl4ns7e" path="res://src/assets/Corral.glb" id="2_r122g"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_tabwl"]
+
+[sub_resource type="Sky" id="Sky_r122g"]
+sky_material = SubResource("ProceduralSkyMaterial_tabwl")
+
+[sub_resource type="Environment" id="Environment_x4uf2"]
+background_mode = 2
+sky = SubResource("Sky_r122g")
+
+[node name="Mundo" type="Node3D"]
+
+[node name="Corral" parent="." instance=ExtResource("2_r122g")]
+
+[node name="Player" parent="." instance=ExtResource("1_tabwl")]
+transform = Transform3D(0.815, 0, 0, 0, 0.815, 0, 0, 0, 0.815, 0, 2.5, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_x4uf2")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.64562815, -0.76354, 0.013063299, 0.026136728, 0.03919039, 0.99888957, -0.7632039, -0.6445703, 0.045258857, 0, 5, 0)
+light_energy = 1.5
+shadow_enabled = true
